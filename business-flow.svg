@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1700" viewBox="0 0 2400 1700" role="img" aria-labelledby="title description">
+<title id="title">投诉与反馈业务流程</title>
+<desc id="description">反馈支持我的、播放器和 Deeplink 三个入口。用户通过联系我们等待人工接待期间，收到含 Deeplink 的引导消息，点击跳转到投诉与反馈。提交后进入待回复、后台客服处理及已回复闭环；原工单补充后恢复待回复。</desc>
+<rect width="2400" height="1700" fill="#f7f9fc"/>
+<text x="110" y="104" fill="#152c42" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="66" font-weight="600" text-anchor="start" dominant-baseline="central">投诉与反馈 · 业务流程</text>
+<text x="110" y="181" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="33" font-weight="400" text-anchor="start" dominant-baseline="central">保留现有客服入口，新增反馈通道，形成异步处理闭环</text>
+<text x="2290" y="108" fill="#087f86" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="39" font-weight="600" text-anchor="middle" dominant-baseline="central">NetShort</text>
+<rect x="930" y="260" width="540" height="128" rx="26" fill="#ffffff" stroke="#dbe3ed" stroke-width="2"/>
+<text x="1200" y="304" fill="#152c42" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="43" font-weight="600" text-anchor="middle" dominant-baseline="central">用户遇到问题</text>
+<text x="1200" y="353" fill="#66768a" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="29" font-weight="400" text-anchor="middle" dominant-baseline="central">自主选择入口</text>
+<polyline points="1200,388 1200,420 580,420 580,460" fill="none" stroke="#91a1b4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="580.0,460.0 588.0,443.0 572.0,443.0" fill="#91a1b4"/>
+<polyline points="1200,420 1685,420 1685,460" fill="none" stroke="#159ba2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1685.0,460.0 1693.0,443.0 1677.0,443.0" fill="#159ba2"/>
+<rect x="180" y="460" width="800" height="190" rx="24" fill="#eef2f8"/>
+<text x="220" y="508" fill="#243e59" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="41" font-weight="500" text-anchor="start" dominant-baseline="central">联系我们 / Contact Us</text>
+<rect x="837" y="485" width="100" height="46" rx="23" fill="#dce5f0"/>
+<text x="887.0" y="508" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="500" text-anchor="middle" dominant-baseline="central">现有</text>
+<text x="220" y="569" fill="#334c66" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" text-anchor="start" dominant-baseline="central">紧急 / 高优先级问题</text>
+<text x="220" y="616" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="400" text-anchor="start" dominant-baseline="central">沿用现有人工客服流程</text>
+<rect x="1150" y="460" width="1070" height="190" rx="24" fill="#e8f7f6"/>
+<text x="1190" y="508" fill="#087f86" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="41" font-weight="500" text-anchor="start" dominant-baseline="central">投诉与反馈 / Feedback</text>
+<rect x="2070" y="485" width="100" height="46" rx="23" fill="#caedeb"/>
+<text x="2120.0" y="508" fill="#087f86" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="500" text-anchor="middle" dominant-baseline="central">新增</text>
+<text x="1190" y="569" fill="#24636b" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="400" text-anchor="start" dominant-baseline="central">入口：我的 / 播放器 / Deeplink</text>
+<text x="1190" y="616" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="400" text-anchor="start" dominant-baseline="central">承接非紧急问题与建议</text>
+<polyline points="580,650 580,700" fill="none" stroke="#7362bb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="580.0,700.0 588.0,683.0 572.0,683.0" fill="#7362bb"/>
+<rect x="180" y="700" width="800" height="160" rx="24" fill="#f0edfa" stroke="#ddd6f0" stroke-width="2"/>
+<text x="220" y="740" fill="#62509e" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="37" font-weight="500" text-anchor="start" dominant-baseline="central">第三入口 · Deeplink</text>
+<text x="220" y="790" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="400" text-anchor="start" dominant-baseline="central">等待人工接待 → 推送含链接的引导消息</text>
+<text x="220" y="832" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="400" text-anchor="start" dominant-baseline="central">用户点击链接，进入「投诉与反馈」</text>
+<polyline points="980,780 1060,780 1060,569 1150,569" fill="none" stroke="#7362bb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1150.0,569.0 1133.0,561.0 1133.0,577.0" fill="#7362bb"/>
+<polyline points="1685,650 1685,900 60,900 60,1110 110,1110" fill="none" stroke="#159ba2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="110.0,1110.0 93.0,1102.0 93.0,1118.0" fill="#159ba2"/>
+<text x="110" y="942" fill="#152c42" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="39" font-weight="500" text-anchor="start" dominant-baseline="central">新增反馈处理闭环</text>
+<rect x="110" y="1000" width="470" height="220" rx="24" fill="#ffffff" stroke="#dbe3ed" stroke-width="2"/>
+<text x="142" y="1053" fill="#152c42" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="500" text-anchor="start" dominant-baseline="central">填写并提交反馈</text>
+<text x="142" y="1125" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="400" text-anchor="start" dominant-baseline="central">选类型 · 填描述 · 传截图</text>
+<text x="142" y="1172" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="400" text-anchor="start" dominant-baseline="central">充值问题需关联订单</text>
+<rect x="680" y="1000" width="470" height="220" rx="24" fill="#fff5e4"/>
+<text x="712" y="1053" fill="#152c42" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="500" text-anchor="start" dominant-baseline="central">提交成功 · 待回复</text>
+<text x="712" y="1125" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="400" text-anchor="start" dominant-baseline="central">预计 1–2 个工作日</text>
+<text x="712" y="1172" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="400" text-anchor="start" dominant-baseline="central">内首次回复</text>
+<rect x="1250" y="1000" width="470" height="220" rx="24" fill="#edf3fe"/>
+<text x="1282" y="1053" fill="#152c42" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="500" text-anchor="start" dominant-baseline="central">后台客服处理</text>
+<text x="1282" y="1125" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="400" text-anchor="start" dominant-baseline="central">查看完整对话，追加回复</text>
+<text x="1282" y="1172" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="400" text-anchor="start" dominant-baseline="central">支持同一工单多次回复</text>
+<rect x="1820" y="1000" width="470" height="220" rx="24" fill="#e8f7f6"/>
+<text x="1852" y="1053" fill="#152c42" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="500" text-anchor="start" dominant-baseline="central">已回复 · 站内查看</text>
+<text x="1852" y="1125" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="400" text-anchor="start" dominant-baseline="central">在「反馈记录」查看详情</text>
+<text x="1852" y="1172" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="31" font-weight="400" text-anchor="start" dominant-baseline="central">个人中心显示未读提醒</text>
+<polyline points="580,1110 680,1110" fill="none" stroke="#159ba2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="680.0,1110.0 663.0,1102.0 663.0,1118.0" fill="#159ba2"/>
+<polyline points="1150,1110 1250,1110" fill="none" stroke="#159ba2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1250.0,1110.0 1233.0,1102.0 1233.0,1118.0" fill="#159ba2"/>
+<polyline points="1720,1110 1820,1110" fill="none" stroke="#159ba2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1820.0,1110.0 1803.0,1102.0 1803.0,1118.0" fill="#159ba2"/>
+<polyline points="2055,1220 2055,1416 1750,1416" fill="none" stroke="#159ba2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1750.0,1416.0 1767.0,1424.0 1767.0,1408.0" fill="#159ba2"/>
+<text x="2100" y="1304" fill="#087f86" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="400" text-anchor="start" dominant-baseline="central">仍需帮助</text>
+<rect x="1150" y="1350" width="600" height="132" rx="22" fill="#ffffff" stroke="#b6dedc" stroke-width="2"/>
+<text x="1450" y="1391" fill="#087f86" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="37" font-weight="500" text-anchor="middle" dominant-baseline="central">原工单补充说明 / 截图</text>
+<text x="1450" y="1444" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="29" font-weight="400" text-anchor="middle" dominant-baseline="central">沿用同一工单，不重复提交</text>
+<polyline points="1150,1416 915,1416 915,1220" fill="none" stroke="#159ba2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="915.0,1220.0 907.0,1237.0 923.0,1237.0" fill="#159ba2"/>
+<text x="600" y="1313" fill="#087f86" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="400" text-anchor="start" dominant-baseline="central">状态回到「待回复」</text>
+<polyline points="110,1562 2290,1562" fill="none" stroke="#dbe3ed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="110" y="1612" fill="#526174" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="400" text-anchor="start" dominant-baseline="central">同一问题持续补充；不同问题提交新反馈。</text>
+<text x="1235" y="1612" fill="#66768a" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="29" font-weight="400" text-anchor="start" dominant-baseline="central">「已回复」表示客服已回应，不代表问题已解决。</text>
+</svg>
