@@ -1,12 +1,12 @@
 {
-  "source_commit": "a80980e027015d093dadbbdbf662521fc58055fd",
-  "index_sha256": "8b00c6077bd88089e5c54bfa1b4270a9e81a5de30f9825f71039f7183c93b293",
-  "published_at": "2026-12-08T07:08:49.886139+00:00",
+  "source_commit": "db9dec4472c71bbaba3f06cb66b9b21c6e5c1e5f",
+  "index_sha256": "bdbecb17b271f56b23bb2aea949d6f721aec2fdac69f85b4104412dad0659ae3",
+  "published_at": "2026-12-08T07:10:34.491731+00:00",
   "files": {
-    "index.html": "8b00c6077bd88089e5c54bfa1b4270a9e81a5de30f9825f71039f7183c93b293",
+    "index.html": "bdbecb17b271f56b23bb2aea949d6f721aec2fdac69f85b4104412dad0659ae3",
     "business-flow.png": "585deb873a81c7decdf8eb8bdff5538a3e64a73914abf906d2b76b1e27b446ba",
     "business-flow.svg": "18fd2a016cd7ff8a5f8b39a83f12f5ccd158ae50801e04958e7ec9622293d02d",
-    "feedback-operations.html": "bb3b6405fd965a1214e27bdf2d3281abbefca2a635d9fc5b859c0dfeae579f0c",
+    "feedback-operations.html": "423db0086aa5bec6ec060a5cd9f7aaaf9a81ad4dd1388c060ed533712665fa45",
     "client-copy-17-languages.xlsx": "96f8f1a229143583f22deb698741e7facb2123fe3cbe8210a54ea7c32fdf5e82",
     "client-copy-17-languages.csv": "b8307d8e8c2240d513c295a3a4fb517a3d3e18257a32836de0457df72b08b63f",
     "feedback-tracking-plan.xlsx": "793cc7aed770636325c0446c55fbba303ba094d715a845c5ad9969b8bd5321af",
