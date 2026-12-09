@@ -1,9 +1,9 @@
 {
-  "source_commit": "6ad37283da1ff1c83a386d42975c969470581b9c",
-  "index_sha256": "5d62935d51afb96f57963e155a29e7908c921207b6cd55dbc4d2b80d11da32c9",
-  "published_at": "2026-12-09T11:48:58.662123+00:00",
+  "source_commit": "0594e9f0b3549e1a9ce435749b3938cadc5f2d80",
+  "index_sha256": "110946302eecdcc7f87c9259ce757da00e9083ccac7a65505f6c6d7a804de527",
+  "published_at": "2026-12-09T11:50:49.092651+00:00",
   "files": {
-    "index.html": "5d62935d51afb96f57963e155a29e7908c921207b6cd55dbc4d2b80d11da32c9",
+    "index.html": "110946302eecdcc7f87c9259ce757da00e9083ccac7a65505f6c6d7a804de527",
     "business-flow.png": "585deb873a81c7decdf8eb8bdff5538a3e64a73914abf906d2b76b1e27b446ba",
     "business-flow.svg": "18fd2a016cd7ff8a5f8b39a83f12f5ccd158ae50801e04958e7ec9622293d02d",
     "feedback-operations.html": "423db0086aa5bec6ec060a5cd9f7aaaf9a81ad4dd1388c060ed533712665fa45",
