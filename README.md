@@ -4,4 +4,4 @@ Published static website artifacts only. Canonical development source remains pr
 
 Website: https://shanxiang0023.github.io/netshort-feedback-demo/
 
-Source version: `0507cd876011de06f64f5e47e7b2cb593a9d123c`
+Source version: `0cc1b20070f957cc925fb378eff957d5b473d761`
